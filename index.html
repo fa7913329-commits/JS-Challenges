@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مدبر — لوحة التحكم</title>
+  <link rel="stylesheet" href="./css/index.css">
+</head>
+<body>
+
+<div class="layout">
+  <div class="sidebar">
+    <div class="brand">
+      <div class="logo"></div>
+      <div>
+        <div class="brand-title">مدبر</div>
+        <div class="brand-sub">إدارة أموالك بذكاء</div>
+      </div>
+    </div>
+
+    <nav class="menu">
+      <a class="menu-link active">الصفحة الرئيسية</a>
+      <a class="menu-link">المعاملات</a>
+      <a class="menu-link">الميزانيات</a>
+      <a class="menu-link">المدخرات</a>
+      <a class="menu-link">الفواتير الدورية</a>
+    </nav>
+
+    <div class="quick">
+      <div class="quick-title">إجراءات سريعة</div>
+      <a class="quick-btn">إرسال أموال</a>
+      <a class="quick-btn">إضافة أموال</a>
+      <a class="quick-btn">دفع فاتورة</a>
+    </div>
+
+    <div class="quick-list">
+      <button class="qbtn" title="إرسال"></button>
+      <button class="qbtn" title="إضافة"></button>
+      <button class="qbtn" title="فاتورة"></button>
+      <button class="qbtn" title="استثمار"></button>
+    </div>
+  </div>
+  <div class="main">
+    <div class="topbar">
+      <div class="user">
+        <img class="avatar" src="./images/avatar-1.jpg" alt="">
+        <div>
+          <div class="u-name">سيف أسامة</div>
+          <div class="u-tag">حساب مميز</div>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="icon-btn"></button>
+        <button class="icon-btn"></button>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="card stat">
+        <div class="stat-title">المصروفات</div>
+        <div class="stat-value">10,000 جنيه</div>
+        <div class="stat-delta bad">1.2% ↓</div>
+      </div>
+      <div class="card stat">
+        <div class="stat-title">الدخل</div>
+        <div class="stat-value">15,000 جنيه</div>
+        <div class="stat-delta good">8.2% ↑</div>
+      </div>
+      <div class="card stat">
+        <div class="stat-title">الرصيد الحالي</div>
+        <div class="stat-value">8,450 جنيه</div>
+        <div class="stat-delta good">2.5% ↑</div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="card table-card">
+        <div class="card-head">
+          <div class="card-title">المعاملات الأخيرة</div>
+          <a class="link">عرض الكل</a>
+        </div>
+
+        <div class="table">
+          <div class="tr th">
+            <div>المعاملة</div>
+            <div>الفئة</div>
+            <div>التاريخ</div>
+            <div>الحالة</div>
+            <div>المبلغ</div>
+          </div>
+
+          <div class="tr">
+            <div class="cell-main">
+              <img src="./images/avatar-2.jpg" class="mini" alt="">
+              <div>
+                <div class="t-title">محمود النجار</div>
+                <div class="t-sub">تحويل أموال</div>
+              </div>
+            </div>
+            <div><span class="pill neutral">دخل</span></div>
+            <div>14 أكتوبر 2025</div>
+            <div><span class="pill good">مكتمل</span></div>
+            <div class="amount good">+ 350 جنيه</div>
+          </div>
+
+          <div class="tr">
+            <div class="cell-main">
+              <div class="mini gray"></div>
+              <div>
+                <div class="t-title">Meat moot</div>
+                <div class="t-sub">دفع مطعم</div>
+              </div>
+            </div>
+            <div><span class="pill warn">طعام</span></div>
+            <div>14 أكتوبر 2025</div>
+            <div><span class="pill good">مكتمل</span></div>
+            <div class="amount bad">- 2200 جنيه</div>
+          </div>
+
+          <div class="tr">
+            <div class="cell-main">
+              <div class="mini gray"></div>
+              <div>
+                <div class="t-title">Amazon</div>
+                <div class="t-sub">تسوق إلكتروني</div>
+              </div>
+            </div>
+            <div><span class="pill info">تسوق</span></div>
+            <div>13 أكتوبر 2025</div>
+            <div><span class="pill good">مكتمل</span></div>
+            <div class="amount bad">- 1250 جنيه</div>
+          </div>
+
+          <div class="tr">
+            <div class="cell-main">
+              <div class="mini gray"></div>
+              <div>
+                <div class="t-title">مصاريف مدرسة</div>
+                <div class="t-sub">دفع قسط</div>
+              </div>
+            </div>
+            <div><span class="pill violet">فواتير</span></div>
+            <div>13 أكتوبر 2025</div>
+            <div><span class="pill good">مكتمل</span></div>
+            <div class="amount bad">- 1400 جنيه</div>
+          </div>
+
+          <div class="tr">
+            <div class="cell-main">
+              <div class="mini gray"></div>
+              <div>
+                <div class="t-title">عمل</div>
+                <div class="t-sub">مرتب شهري</div>
+              </div>
+            </div>
+            <div><span class="pill neutral">دخل</span></div>
+            <div>12 أكتوبر 2025</div>
+            <div><span class="pill good">مكتمل</span></div>
+            <div class="amount good">+ 2500 جنيه</div>
+          </div>
+
+          <div class="tr">
+            <div class="cell-main">
+              <div class="mini gray"></div>
+              <div>
+                <div class="t-title">Shell محطة وقود</div>
+                <div class="t-sub">وقود سيارة</div>
+              </div>
+            </div>
+            <div><span class="pill warn">مواصلات</span></div>
+            <div>12 أكتوبر 2025</div>
+            <div><span class="pill hold">معلق</span></div>
+            <div class="amount bad">- 700 جنيه</div>
+          </div>
+
+          <div class="tr">
+            <div class="cell-main">
+              <div class="mini gray"></div>
+              <div>
+                <div class="t-title">هدايا</div>
+                <div class="t-sub">مناسبات</div>
+              </div>
+            </div>
+            <div><span class="pill danger">هدايا</span></div>
+            <div>11 أكتوبر 2025</div>
+            <div><span class="pill good">مكتمل</span></div>
+            <div class="amount bad">- 780 جنيه</div>
+          </div>
+
+          <div class="tr">
+            <div class="cell-main">
+              <div class="mini gray"></div>
+              <div>
+                <div class="t-title">عيادة</div>
+                <div class="t-sub">زيارة</div>
+              </div>
+            </div>
+            <div><span class="pill teal">صحة</span></div>
+            <div>10 أكتوبر 2025</div>
+            <div><span class="pill good">مكتمل</span></div>
+            <div class="amount bad">- 500 جنيه</div>
+          </div>
+
+          <div class="tr">
+            <div class="cell-main">
+              <div class="mini gray"></div>
+              <div>
+                <div class="t-title">تعليم</div>
+                <div class="t-sub">كورسات</div>
+              </div>
+            </div>
+            <div><span class="pill neutral">تعليم</span></div>
+            <div>9 أكتوبر 2025</div>
+            <div><span class="pill good">مكتمل</span></div>
+            <div class="amount bad">- 250 جنيه</div>
+          </div>
+        </div>
+      </div>
+      <div>
+    
+        <div class="card activity">
+          <div class="card-head">
+            <div class="card-title">الأنشطة الحديثة</div>
+          </div>
+
+          <div class="act-box info">
+            <div class="act-head">إنشاء حساب توفير جديد</div>
+            <div class="act-sub">تم إنشاء حساب توفير؛ تفاصيل البطاقة بانتظار تفعيل ناجح</div>
+            <div class="act-time">منذ ساعة</div>
+          </div>
+
+          <div class="act-box good">
+            <div class="act-head">إضافة بطاقة جديدة</div>
+            <div class="act-sub">تمت إضافة بطاقة Visa 2847**** بنجاح</div>
+            <div class="act-time">منذ 3 ساعات</div>
+          </div>
+
+          <a class="link mt">عرض جميع الأنشطة (23)</a>
+        </div>
+
+        <div class="card bills">
+          <div class="card-head">
+            <div class="card-title">الفواتير الشهرية</div>
+            <a class="link">عرض الكل</a>
+          </div>
+
+          <div class="bills-total">
+            <div class="bills-num">1920 <span>جنيه</span></div>
+            <div class="bills-sub">إجمالي الفواتير المستحقة</div>
+          </div>
+
+          <div class="bills-grid">
+            <div class="bill">
+              <div class="bill-ico yellow"></div>
+              <div class="bill-title">كهرباء</div>
+              <div class="bill-amount">400 جنيه</div>
+              <div class="bill-note bad">يستحق خلال 3 أيام</div>
+            </div>
+
+            <div class="bill">
+              <div class="bill-ico blue"></div>
+              <div class="bill-title">إنترنت</div>
+              <div class="bill-amount">450 جنيه</div>
+              <div class="bill-note bad">يستحق غدًا</div>
+            </div>
+
+            <div class="bill">
+              <div class="bill-ico red"></div>
+              <div class="bill-title">Netflix</div>
+              <div class="bill-amount">780 جنيه</div>
+              <div class="bill-note muted">منذ 15 يوم (مدفوع)</div>
+            </div>
+
+            <div class="bill">
+              <div class="bill-ico green"></div>
+              <div class="bill-title">هاتف</div>
+              <div class="bill-amount">290 جنيه</div>
+              <div class="bill-note good">بعد 10 أيام</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
